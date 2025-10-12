@@ -1,0 +1,28 @@
+@media (max-width: 768px) {
+    body {
+        background-color: #F8FAFC;
+    }
+
+    .faq_container {
+        width: 412px;
+        height: 100%;
+    }
+
+    .title {
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    .container_one {
+        height: 30%;
+    }
+
+    .container_two {
+        height: 70%;
+        padding: 30px;
+    }
+
+    .author-info {
+        display: none;
+    }
+}
